@@ -1,16 +1,28 @@
-# React + Vite
+# Orbit Counter
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React + Vite starter counter app practicing component state updates with `useState` and UI styling.
 
-Currently, two official plugins are available:
+## What It Does
+- Renders a hero section displaying the bundled starter graphics (`hero.png`, React logo, and Vite logo).
+- Provides an interactive counter button (`Count is {count}`) powered by React's `useState(0)` hook that increments the count on each click.
+- Demonstrates Vite hot module replacement (HMR) when editing `src/App.jsx`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Structure (`src/`)
+```text
+src/
+├── assets/       # Bundled image assets (hero.png, react.svg, vite.svg)
+├── App.css       # Component and layout styles for App
+├── App.jsx       # Main App component with the interactive counter state
+├── index.css     # Global base styles
+└── main.jsx      # Application entry point
+```
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Running Locally
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
